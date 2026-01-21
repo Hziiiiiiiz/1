@@ -1,0 +1,11 @@
+# This file is used internally by FFMPEG.
+file 'file:D:/MANIM/media/videos/demo/1080p60/partial_movie_files/Tem/3977891868_1742846254_223132457.mp4'
+file 'file:D:/MANIM/media/videos/demo/1080p60/partial_movie_files/Tem/2852726489_667144672_2179397398.mp4'
+file 'file:D:/MANIM/media/videos/demo/1080p60/partial_movie_files/Tem/2852726489_1044058192_1101682277.mp4'
+file 'file:D:/MANIM/media/videos/demo/1080p60/partial_movie_files/Tem/2852726489_667144672_1209802930.mp4'
+file 'file:D:/MANIM/media/videos/demo/1080p60/partial_movie_files/Tem/2852726489_2520775816_4093635241.mp4'
+file 'file:D:/MANIM/media/videos/demo/1080p60/partial_movie_files/Tem/2852726489_667144672_2158277692.mp4'
+file 'file:D:/MANIM/media/videos/demo/1080p60/partial_movie_files/Tem/2852726489_656565460_1825931225.mp4'
+file 'file:D:/MANIM/media/videos/demo/1080p60/partial_movie_files/Tem/2852726489_667144672_1632290334.mp4'
+file 'file:D:/MANIM/media/videos/demo/1080p60/partial_movie_files/Tem/2852726489_487606412_61257058.mp4'
+file 'file:D:/MANIM/media/videos/demo/1080p60/partial_movie_files/Tem/2852726489_4166842112_870926997.mp4'
